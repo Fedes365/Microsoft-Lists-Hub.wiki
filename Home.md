@@ -8,7 +8,7 @@
 <table>
 <tbody>
   <tr>
-    <td width="400px" height="400px" valign="bottom"><a href="https://www.google.it"><p align="center"><img valign="top" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Templates/main/Microsoft%20Teams%20news%20feed/MS-Style-Thumb.png" width="300px" height="244px"></p></td>
+    <td width="600px" height="400px" valign="bottom"><a href="https://www.google.it"><p align="center"><img valign="top" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Templates/main/Microsoft%20Teams%20news%20feed/MS-Style-Thumb.png" width="300px" height="244px"></p></td>
     <td style="border:1px solid red">/_layouts/15/quiklnch.aspx</td>
     <td bgcolor="green">Rocket</td>
     <td class="tg-0pky">Look and Feel</td>
