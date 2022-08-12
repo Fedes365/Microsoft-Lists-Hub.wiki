@@ -3,5 +3,5 @@
 <p></p>
 
 
-| <a href="https://www.google.it"><img src="https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/Templates-Wiki-Card.svg"></a> | <img src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Templates/main/Microsoft%20Teams%20news%20feed/MS-Style-Thumb.png" width="422px" height="222px"><br><img src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Templates/main/Microsoft%20Teams%20news%20feed/MS-Style-Thumb.png" width="422px" height="222px"> |
+| <a href="https://www.google.it"><img src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Templates-Wiki-Card.svg"></a> | <img src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Templates/main/Microsoft%20Teams%20news%20feed/MS-Style-Thumb.png" width="422px" height="222px"><br><img src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Templates/main/Microsoft%20Teams%20news%20feed/MS-Style-Thumb.png" width="422px" height="222px"> |
 |----------------------------------------------------------------|----------------------------------------------------|
