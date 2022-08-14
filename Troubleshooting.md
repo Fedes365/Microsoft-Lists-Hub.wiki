@@ -2,9 +2,10 @@
 
 # WORK IN PROGRESS
 
-| 1️⃣ **Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.** |
+| <h3>1️⃣ **Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.**</h3> |
 |:-----------------|
-|<details><summary>**Explanation**</summary> <br>Heading <br> <img src="https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/Introduction-Card.svg" width="20%"> </details> |
+|<details><summary>**Explanation**</summary><br>Heading<br> <img src="https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/Introduction-Card.svg" width="20%"> </details> |
+||
 
 <br>
 
@@ -25,3 +26,8 @@
 |<details><summary>**Explanation**</summary> Heading </details> |
 
 
+<details>
+<summary><b>View code</b></summary>
+<p>
+
+</p></details>
