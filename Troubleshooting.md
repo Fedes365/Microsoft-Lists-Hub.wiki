@@ -1,5 +1,3 @@
-<span style="color:blue">some *This is Blue italic.* text</span>
-
 # WORK IN PROGRESS
 
 | 1️⃣ **Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.** |
