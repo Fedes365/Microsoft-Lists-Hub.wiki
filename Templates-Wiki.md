@@ -1,0 +1,24 @@
+<p align="center">
+<a href="https://github.com/Fedes365/Microsoft-Lists-Hub/wiki"><img src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Back-Button.svg" width="15%" height="15%">
+</p>
+<h3 align="center">Select a tutorial from the cards below to learn more about Microsoft Lists JSON formatting!</h1>
+<p align="center">
+<a href="https://github.com/Fedes365/Microsoft-Lists-Templates/wiki/Calendar-view-basic-knowledge"><img src="https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/Templates-Wiki/Calendar-Card.svg" width="25%" height="25%"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Fedes365/Microsoft-Lists-Templates/wiki/Create-a-Microsoft-Lists-custom-calendar"><img src="https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/Templates-Wiki/Custom-Calendar-Card.svg" width="25%" height="25%"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Fedes365/Microsoft-Lists-Templates/wiki/Eisenhower-Matrix"><img src="https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/Templates-Wiki/Eisenhower-Card.svg" width="25%" height="25%"></a>
+</p>
+<br>
+<p align="center">
+<a href="https://github.com/Fedes365/Microsoft-Lists-Templates/wiki/Keep-track-of-your-activities-with-Microsoft-Lists-and-Power-Automate"><img src="https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/Templates-Wiki/Activity-Tracking-Card.svg" width="25%" height="25%"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Fedes365/Microsoft-Lists-Templates/wiki/Let's-create-a-GANTT-chart-with-Microsoft-Lists"><img src="https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/Templates-Wiki/GANTT-Chart-Card.svg" width="25%" height="25%"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Fedes365/Microsoft-Lists-Templates/wiki/SMART-Goals"><img src="https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/Templates-Wiki/SMART-Goals-Card.svg" width="25%" height="25%"></a>
+</p>
+<br>
+<p align="center">
+<a href="https://github.com/Fedes365/Microsoft-Lists-Templates/wiki/Teams-News-Feed"><img src="https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/Templates-Wiki/Teams-News-Feed-Card.svg" width="25%" height="25%"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Fedes365/Microsoft-Lists-Templates/wiki/Build-your-own-SharePoint-%22Site-Settings%22-UI-with-Microsoft-Lists"><img src="https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/Templates-Wiki/Custom-Settings-Card.svg" width="25%" height="25%"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Fedes365/Microsoft-Lists-Templates/wiki/Build-a-basic-elearning-platform-with-one-List-(not-supported-by-Microsoft-yet)"><img src="https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/Templates-Wiki/Elearning-Card.svg" width="25%" height="25%"></a>
+</p>
+<br>
+<p align="center">
+<a href="https://github.com/Fedes365/Microsoft-Lists-Templates/wiki/Star-Rating:-a-new-way-to-rate-documents-and-info-with-Microsoft-Lists"><img src="https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/Templates-Wiki/Star-Rating-Card.svg" width="25%" height="25%"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://about:blank"><img src="https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/Templates-Wiki/Cascading-Card.svg" width="25%" height="25%"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://about:blank"><img src="https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/Templates-Wiki/Question-Card.svg" width="25%" height="25%"></a>
+</p>
+<br>
+<br>
+<br>
+<br>
+<br>
