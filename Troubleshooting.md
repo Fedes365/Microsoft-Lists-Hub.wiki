@@ -1,21 +1,21 @@
-| 🟣 **Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.** |
+| 1️⃣ **Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.** |
 |:-----------------|
 |<details><summary>**Explanation**</summary> Heading <br> <img src="https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/Introduction-Card.svg" width="20%"> </details> |
 
 <br>
 
-| 🟣 **Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.** |
+| 2️⃣ **Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.** |
 |:-----------------|
 |<details><summary>**Explanation**</summary> Heading </details> |
 
 <br>
 
-| 🟣 **Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.** |
+| 3️⃣ **Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.** |
 |:-----------------|
 |<details><summary>**Explanation**</summary> Heading </details> |
 
 <br>
 
-| 🟣 **Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.** |
+| 4️⃣ **Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.** |
 |:-----------------|
 |<details><summary>**Explanation**</summary> Heading </details> |
