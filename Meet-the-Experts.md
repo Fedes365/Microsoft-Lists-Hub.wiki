@@ -1,7 +1,7 @@
 <p align="center">
 <a href="https://github.com/Fedes365/Microsoft-Lists-Hub/wiki"><img src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Back-Button.svg" width="15%" height="15%">
 </p>
-<p align="center">
+<p align="left">
 <a href="https://about:blank"><img src="https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/DeLuca-Card.svg" width="28%" height="28%"><a href="https://about:blank"><img src="https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/DeLuca-Card.svg" width="28%" height="28%"><a href="https://about:blank"><img src="https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/DeLuca-Card.svg" width="28%" height="28%"><a href="https://about:blank"><img src="https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/DeLuca-Card.svg" width="28%" height="28%"></a>
 </p>
 
