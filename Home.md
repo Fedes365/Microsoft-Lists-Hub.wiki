@@ -13,5 +13,12 @@
 <br>
 <br>
 
-<img align="left" width="100" height="100" src="http://www.fillmurray.com/100/100">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit.
+<a href="https://zerg00s.github.io/sp-modern-classes/"><img align="left" width="100" height="100" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/SharePoint-Classes.svg"></a>**SharePoint Online Modern UI Classes**. [Denis Molodtsov](https://github.com/Zerg00s) built a complete list of SharePoint classes to be used in Microsoft Lists JSON formatting and SharePoint Framework solutions. This list is very useful if you want to apply a further customization to your solution, taking advance of a visual preview of each class.
 
+<br>
+
+<a href="https://zerg00s.github.io/sp-modern-classes/"><img align="left" width="100" height="100" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Flicon.svg"></a>**Fluent UI Icon Search**. A search engine where you can find all the "_out of the box_" icons to be used in Microsoft Lists, thanks to [Chris Kent](https://thechriskent.com/).
+
+<br>
+
+<a href="https://www.google.com/search?q=color+picker"><img align="left" width="100" height="100" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Color-Picker.svg"></a>**HEX color picker**. A basic color picker to select a specific color based in its HEX value (eg. #fcba03) or its RGB (eg. 252, 186, 3). While editing your JSON, you may want to edit the [style property](https://docs.microsoft.com/en-us/sharepoint/dev/declarative-customization/formatting-syntax-reference#style) too, applying a specific color to anything that could be coloured, such as a box, a text, a border and so on...
