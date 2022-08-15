@@ -6,7 +6,7 @@
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 </p>
 <p align="left">
-<a href="https://about:blank"><img src="https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/DeLuca-Card.svg" width="30%" height="30%"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://www.youtube.com/c/GiulianoDeLuca/search?query=Microsoft%20Lists"><img src="https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/DeLuca-Card.svg" width="30%" height="30%"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </p>
 <br>
 <br>
