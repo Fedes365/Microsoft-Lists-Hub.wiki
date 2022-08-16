@@ -3,7 +3,7 @@
 </p>
 <br>
 <p align="center">
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+This page shows an overview of Microsoft 365 experts and MVPs who create and share Microsoft Lists solutions and templates. Click on a card below to have a look at their respective works and professional profiles.
 </p>
 <p align="left">
 <a href="https://bit.ly/list-my-activities"><img src="https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/Kawahara.svg" width="30%" height="30%"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.youtube.com/c/GiulianoDeLuca/search?query=Microsoft%20Lists"><img src="https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/DeLuca-Card.svg" width="30%" height="30%"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://twitter.com/aaclage"><img src="https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/Lage-Card.svg" width="30%" height="30%"></a>
