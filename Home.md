@@ -23,6 +23,7 @@
 <a href="https://zerg00s.github.io/sp-modern-classes/"><img align="left" width="100" height="100" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Flicon.svg"></a>**Fluent UI Icon Search**. A search engine where you can find all the "_out of the box_" icons to be used in Microsoft Lists, thanks to [Chris Kent](https://thechriskent.com/).
 </p>
 <br>
+<br>
 <p align="left">
 
 <a href="https://www.google.com/search?q=color+picker"><img align="left" width="100" height="100" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Color-Picker.svg"></a>**HEX color picker**. A basic color picker to select a specific color based on its HEX value (eg. #fcba03) or its RGB (eg. 252, 186, 3). While editing your JSON, you may want to setup a [style property](https://docs.microsoft.com/en-us/sharepoint/dev/declarative-customization/formatting-syntax-reference#style) too, by applying a specific color to anything that could be coloured, such as a box, a text, a border and so on...
