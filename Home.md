@@ -13,9 +13,9 @@
 
 |              ![](https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Level-Table.Title.svg)              | <h3>DESCRIPTION</h3>                                                                           | 
 |:-----------------------------------:|-----------------------------------------------------------------------------------------|
-|LEVEL 1|Lorem ipsum dolor sit amet|
-|LEVEL 2|Lorem ipsum dolor sit amet|
-|LEVEL 3|Lorem ipsum dolor sit amet|
+|&nbsp;&nbsp;**LEVEL 1**&nbsp;&nbsp;|Lorem ipsum dolor sit amet|
+|&nbsp;&nbsp;**LEVEL 2**&nbsp;&nbsp;|Lorem ipsum dolor sit amet|
+|&nbsp;&nbsp;**LEVEL 3**&nbsp;&nbsp;|Lorem ipsum dolor sit amet|
 <br>
 <br>
 
