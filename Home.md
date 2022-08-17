@@ -9,6 +9,16 @@
 </p>
 <br>
 
+![](https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/Learning-Path-Bar.svg)
+
+|              <h3>**LEVEL**</h3>              | <h3>DESCRIPTION</h3>                                                                           | 
+|:-----------------------------------:|-----------------------------------------------------------------------------------------|
+|LEVEL 1|Lorem ipsum dolor sit amet|
+|LEVEL 2|Lorem ipsum dolor sit amet|
+|LEVEL 3|Lorem ipsum dolor sit amet|
+<br>
+<br>
+
 ![](https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/Hack-Tools-Bar.svg)
 <br>
 <br>
