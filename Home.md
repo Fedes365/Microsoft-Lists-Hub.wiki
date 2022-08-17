@@ -13,9 +13,9 @@
 
 |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![](https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Level-Table-Title.svg)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| ![](https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Description-Table-Title.svg)| 
 |:-----------------------------------:|-----------------------------------------------------------------------------------------|
-|**LEVEL 1**|Lorem ipsum dolor sit amet, consectetur adipiscing elit,<br>sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.<br>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris<br> nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in <br>reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.<br> Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia<br> deserunt mollit anim id est laborum.|
-|&nbsp;&nbsp;**LEVEL 2**&nbsp;&nbsp;|Lorem ipsum dolor sit amet|
-|&nbsp;&nbsp;**LEVEL 3**&nbsp;&nbsp;|Lorem ipsum dolor sit amet|
+|<h3><b>LEVEL 1</h3></b>|Lorem ipsum dolor sit amet, consectetur adipiscing elit,<br>sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.<br>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris<br> nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in <br>reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.<br> Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia<br> deserunt mollit anim id est laborum.|
+|&nbsp;&nbsp;<h3><b>LEVEL 2</h3></b>&nbsp;&nbsp;|Lorem ipsum dolor sit amet|
+|&nbsp;&nbsp;<h3><b>LEVEL 3</h3></b>&nbsp;&nbsp;|Lorem ipsum dolor sit amet|
 <br>
 <br>
 
