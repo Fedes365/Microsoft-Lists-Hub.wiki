@@ -11,7 +11,7 @@
 
 ![](https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/Learning-Path-Bar.svg)
 
-|              <h3>**LEVEL**</h3>              | <h3>DESCRIPTION</h3>                                                                           | 
+|              ![](https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Level-Table.Title.svg)              | <h3>DESCRIPTION</h3>                                                                           | 
 |:-----------------------------------:|-----------------------------------------------------------------------------------------|
 |LEVEL 1|Lorem ipsum dolor sit amet|
 |LEVEL 2|Lorem ipsum dolor sit amet|
