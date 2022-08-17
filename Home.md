@@ -22,13 +22,14 @@
 <table>
 <thead>
   <tr>
-    <th style="font-weight:bold; vertical-align:top"><img src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Level-Table.Title.svg"></th>
+    <th style="width:400px"><img src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Level-Table.Title.svg"></th>
     <th>DESCRIPTION</th>
   </tr>
 </thead>
 <tbody>
   <tr>
-    <td style="text-align:center"><b>LEVEL 1</b></td>
+    <td>LEVEL 1</td>
+    <td style="text-align:center"></td>
 
 ![](https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/Hack-Tools-Bar.svg)
 <br>
