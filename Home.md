@@ -19,18 +19,6 @@
 <br>
 <br>
 
-<table>
-<thead>
-  <tr>
-    <th style="width:400px"><img src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Level-Table.Title.svg"></th>
-    <th>DESCRIPTION</th>
-  </tr>
-</thead>
-<tbody>
-  <tr>
-    <td>LEVEL 1</td>
-    <td style="text-align:center"></td>
-
 ![](https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/Hack-Tools-Bar.svg)
 <br>
 The following resources are additional tools that could help you create custom JSON formatting for you list. These tools would require a little more **advanced knowledge** of Microsoft Lists, therefore beyond the Level 1 of the suggested learning path illustrated above.
