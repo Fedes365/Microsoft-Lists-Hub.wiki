@@ -5,7 +5,7 @@
 </p>
 <br>
 <p align="center">
-<a href="https://github.com/Fedes365/Microsoft-Lists-Hub/wiki/Meet-the-Experts"><img src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Meet-Experts-Card.svg" width="294px" height="154px"></a>&nbsp;<a href="https://pnp.github.io/List-Formatting/"><img src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Microsoft-Samples-Card.svg" width="294px" height="154px"></a>
+<a href="https://github.com/Fedes365/Microsoft-Lists-Hub/wiki/Meet-the-Experts"><img src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Meet-Experts-Card.svg" width="294px" height="154px"></a>&nbsp;<a href="https://pnp.github.io/List-Formatting/"><img src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Microsoft-Samples-Card.svg" width="294px" height="154px"></a>&nbsp;<a href="https://www.youtube.com/playlist?list=PLR9nK3mnD-OXxJ19qDFQi0J0nUimimwKQ"><img src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Microsoft-Videos-Card.svg" width="294px" height="154px"></a>
 </p>
 <br>
 
