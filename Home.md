@@ -21,7 +21,7 @@
 
 ![](https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/Hack-Tools-Bar.svg)
 <br>
-<h3></h3>
+<h3> </h3>
 The following resources are additional tools that could help you create custom JSON formatting for you list. These tools would require a little more **advanced knowledge** of Microsoft Lists, therefore beyond the Level 1 of the suggested learning path illustrated above.
 <br>
 
