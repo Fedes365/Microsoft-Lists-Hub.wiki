@@ -15,6 +15,8 @@
 
 ![](https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/Learning-Path-Bar.svg)
 
+**Every learning path is unique like you**. The table below describes a possible learning path with its suggested steps. Even if you may want to explore immediately some advanced concepts, this table could help you optimize your learning experience with a general guidance about the topics related to each level, the features offered by Microsoft Lists and the required skills you could improve to become familiar with JSON formatting.
+
 |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![](https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Level-Table-Title.svg)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| ![](https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Description-Table-Title.svg)| 
 |:-----------------------------------:|-----------------------------------------------------------------------------------------|
 |<h3><b>LEVEL 1 - The basics</h3></b>|You have a general understanding of [how JSON works](https://techcommunity.microsoft.com/t5/microsoft-365-pnp-blog/introduction-to-json/ba-p/2049369) and make use of<br> some basic [column formatting examples](https://docs.microsoft.com/en-us/sharepoint/dev/declarative-customization/column-formatting) provided by Microsoft Official Docs,<br> without focusing too much on styles and classes. Firstly, must work fine. ✔️|
