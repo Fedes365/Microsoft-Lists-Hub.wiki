@@ -13,7 +13,7 @@
 
 |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![](https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Level-Table-Title.svg)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| ![](https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Description-Table-Title.svg)| 
 |:-----------------------------------:|-----------------------------------------------------------------------------------------|
-|<h3><b>LEVEL 1 - The basics</h3></b>|You have a general understanding of how JSON works and make use of<br> the column formatting examples provided by Microsoft Official Docs,<br> without focusing too much on style and classes.<br>Things must work fine first.|
+|<h3><b>LEVEL 1 - The basics</h3></b>|You have a general understanding of how JSON works and make use of<br> some basic column formatting examples provided by Microsoft Official Docs,<br> without focusing too much on style and classes.<br>Things must work fine first.|
 |&nbsp;&nbsp;<h3><b>LEVEL 2</h3></b>&nbsp;&nbsp;|Lorem ipsum dolor sit amet|
 |&nbsp;&nbsp;<h3><b>LEVEL 3</h3></b>&nbsp;&nbsp;|Lorem ipsum dolor sit amet|
 <br>
