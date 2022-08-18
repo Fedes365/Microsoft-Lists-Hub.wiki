@@ -13,7 +13,7 @@
 
 |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![](https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Level-Table-Title.svg)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| ![](https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Description-Table-Title.svg)| 
 |:-----------------------------------:|-----------------------------------------------------------------------------------------|
-|<h3><b>LEVEL 1</h3></b>|Lorem ipsum dolor sit amet, consectetur adipiscing elit,<br>sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.<br>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris<br> nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in <br>reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.<br> Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia<br> deserunt mollit anim id est laborum.|
+|<h3><b>LEVEL 1 - The basics</h3></b>|You have a general understanding of how JSON works and make use of the column formatting examples provided by Microsoft Official Docs, without focusing too much on style and classes. Things must work fine first.|
 |&nbsp;&nbsp;<h3><b>LEVEL 2</h3></b>&nbsp;&nbsp;|Lorem ipsum dolor sit amet|
 |&nbsp;&nbsp;<h3><b>LEVEL 3</h3></b>&nbsp;&nbsp;|Lorem ipsum dolor sit amet|
 <br>
