@@ -13,4 +13,4 @@ The goal of this recap is to help users move from the Level 1 of the Learning Pa
 <img src="https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/Man-Thinking.svg">
 </p>
 
-The more things we setup the more rich and complex will be the final meaningful result, having always in mind our goal: a pleasant evening, a comfortable house to live or making other people work better and in less time with Microsoft Lists!
+The more things we setup the more **rich and complex** will be our final result, having always in mind our main goals: a pleasant dinner with our friends, a comfortable house to live or helping other people **work better and in less time** with Microsoft Lists!
