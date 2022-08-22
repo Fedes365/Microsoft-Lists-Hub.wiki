@@ -53,30 +53,30 @@ Taking the example image displayed above as a reference, here is a short descrip
 <br>
 <p align="left">
 
-<img align="left" width="140" height="64" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Bracket-Part.svg"></a>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+<img align="left" width="140" height="64" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Bracket-Part.svg"> A JSON code **always** starts with a left bracket <b> `{` </b> and always ends with a right bracket <b> `}` </b>. JSON grammar requires using different types of brackets in other parts too (see the image above).
 </p>
 <br>
 <p align="left">
 
-<img align="left" width="140" height="64" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Schema-Part.svg"></a>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+<img align="left" width="140" height="64" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Schema-Part.svg">A JSON schema is not exactly intuitive for end users, given that they won't directly interact with this part in Microsoft Lists. Generally speaking, a schema is defined as "_a powerful tool for validating the structure of JSON data_" ([LINK](https://json-schema.org/understanding-json-schema/)). When it comes to Microsoft Lists, a Schema is like a document where a seller keeps note of all the things he/she can offer to customers. When a user/customer asks for something through a JSON _grammatically_ correct, Microsoft server will check the Schema to determine if it can deliver the requested content or not.
 </p>
 <br>
 <p align="left">
 
-<img align="left" width="140" height="64" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/ElmType-Part.svg"></a>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+<img align="left" width="140" height="64" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/ElmType-Part.svg"> With an [elmType](https://docs.microsoft.com/en-us/sharepoint/dev/declarative-customization/formatting-syntax-reference#elmtype) we are telling Microsoft what type of object we want to display. For example, when furnishing our living room we could say "_I want a table here, a sofa there and a bookcase near the window_". We are basically deciding what objects to place in our room, while we can add more details about funcionalities and appearance through attributes and style (see below).
 </p>
 <br>
 <p align="left">
 
-<img align="left" width="140" height="64" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Style-Part.svg"></a>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+<img align="left" width="140" height="64" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Attributes-Part.svg">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 </p>
 <br>
 <p align="left">
-<img align="left" width="140" height="64" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Attributes-Part.svg"></a>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+<img align="left" width="140" height="64" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Style-Part.svg">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 </p>
 <br>
 <p align="left">
-<img align="left" width="140" height="64" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/TxtContent-Part.svg"></a>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+<img align="left" width="140" height="64" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/TxtContent-Part.svg">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 </p>
 <br>
 <p align="left">
