@@ -72,7 +72,7 @@ Taking the example image displayed above as a reference, here is a short descrip
 </p>
 <br>
 <p align="left">
-<img align="left" width="140" height="64" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Style-Part.svg">The style property is the kingdom of "make-up" and our tastes and fantasy can create something useful and beautiful too! Microsoft Lists allows a lot of [style instructions](https://docs.microsoft.com/en-us/sharepoint/dev/declarative-customization/formatting-syntax-reference#style) we can choose from. According to Microsoft Docs examples, you may have noticed that it's possible to setup the appearance both with classes and styles, so what's the difference? Well, classes are like "default styles" of a painting catalogue whereas you can apply a more specific color code in case you wanted a super custom painting for your living room.
+<img align="left" width="140" height="64" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Style-Part.svg">The style property is the kingdom of "make-up" and our tastes and fantasy can create something useful and beautiful too! Microsoft Lists allows a lot of <a href="https://docs.microsoft.com/en-us/sharepoint/dev/declarative-customization/formatting-syntax-reference"> style instructions</a> we can choose from. According to Microsoft Docs examples, you may have noticed that it's possible to setup the appearance both with classes and styles, so what's the difference? Well, classes are like "default styles" of a painting catalogue whereas you can apply a more specific color code in case you wanted a super custom painting for your living room.
 </p>
 <br>
 <p align="left">
