@@ -47,6 +47,7 @@ This is a pretty basic example of column formatting, where each cell of a column
 <a href="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/JSON-Structure.png"><img src="https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/JSON-Structure-Zoom.png"></a>
 <br>
 <br>
+### JSON main components descriptions
 Taking the example image displayed above as a reference, here is a short description of each coloured part of our JSON code:
 <br>
 <br>
