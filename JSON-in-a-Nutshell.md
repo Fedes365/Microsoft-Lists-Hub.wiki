@@ -35,6 +35,7 @@ Ok, let's say we have learned the fundamentals (grammar) of JSON and now we want
 <i><b>Ok, but then what's the content we can add in JSON???</b></i>
 </p>
 <br>
+
 Well, as described in Microsoft Docs, there are a lot of **allowed things** we can write in Microsoft Lists JSON. For example, let's take the preview showed above:
 
 <p align="center">
