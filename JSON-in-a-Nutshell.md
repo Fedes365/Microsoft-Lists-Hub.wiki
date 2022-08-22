@@ -44,4 +44,4 @@ Well, as described in Microsoft Docs, there are a lot of **allowed things** we c
 This is a pretty basic example of column formatting, where each cell of a column has the same appearance, other than the text content. Yes, of course we could get this result just by using the wizard user interface. **But**, if we switch to the advanced formatting interface, we can see the corresponding JSON, _pre-built_ for us by Microsoft Lists application. So, let's have a look at the JSON structure with a visual overview:
 <br>
 <br>
-<a href="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/JSON-Structure-Zoom.png"><img src="https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/JSON-Structure-Zoom.png"></a>
+<a href="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/JSON-Structure.png"><img src="https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/JSON-Structure-Zoom.png"></a>
