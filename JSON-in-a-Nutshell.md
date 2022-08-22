@@ -16,10 +16,10 @@ The goal of this recap is to help users move from the Level 1 of the Learning Pa
 The more things we setup the more **rich and complex** will be our final result, having always in mind our main goals: a pleasant dinner with our friends, a comfortable house to live or helping other people **work better and in less time** with Microsoft Lists!
 
 ### Formatting in Microsoft Lists: a communication process
-So if we can do all of those things in real life as mentioned in the examples above, how can we transform our decisions, tastes and business needs in a list? We'll have to use **communication** to talk with Microsoft servers and tell them what we want to do. And like in any communication process, "_language_" is involved with its own **grammar**, a specific medium and the **allowed content** to be delivered.
+So if we can do all of those things in real life as mentioned in the examples above, how can we transform our decisions, tastes and user needs in a list? We'll have to use **communication** to talk with Microsoft servers and tell them what we want to do. And like in any communication process, "_language_" is involved with its own **grammar**, a specific medium and the **allowed content** to be delivered.
 
 <p align=center>
 <img src="https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/JSON-Process.svg">
 </p>
 
-Therefore, when we use JSON formatting in Microsoft Lists, we are basically communicating a **set of properly organized instructions**, based on some [basic rules](https://techcommunity.microsoft.com/t5/microsoft-365-pnp-blog/introduction-to-json/ba-p/2049369) JSON is composed of. In return, what we get as a "reply" by Microsoft servers is a visual implementation of those instructions: our list formatted with a layout, appearance and funcionalities we need and consider meaningful for our needs. The more long and complex is our set of instructions, the more visually rich is our final result.
+Therefore, when we use JSON formatting in Microsoft Lists, we are basically communicating a **set of properly organized instructions**, based on some [basic rules](https://techcommunity.microsoft.com/t5/microsoft-365-pnp-blog/introduction-to-json/ba-p/2049369) JSON is composed of. In return, what we get as a "reply" by Microsoft servers is a visual implementation of those instructions: our list formatted with a layout, appearance and funcionalities we consider meaningful and necessary for our needs. The more long and complex is our set of instructions, the more visually rich will be our final result.
