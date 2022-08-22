@@ -63,16 +63,16 @@ Taking the example image displayed above as a reference, here is a short descrip
 <br>
 <p align="left">
 
-<img align="left" width="140" height="64" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/ElmType-Part.svg"> With an [elmType](https://docs.microsoft.com/en-us/sharepoint/dev/declarative-customization/formatting-syntax-reference#elmtype) we are telling Microsoft what type of object we want to display. For example, when furnishing our living room we could say "_I want a table here, a sofa there and a bookcase near the window_". We are basically deciding what objects to place in our room, while we can add more details about funcionalities and appearance through attributes and style (see below).
+<img align="left" width="140" height="64" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/ElmType-Part.svg"> With an [elmType](https://docs.microsoft.com/en-us/sharepoint/dev/declarative-customization/formatting-syntax-reference#elmtype) we are telling Microsoft what type of object we want to display. For example, when furnishing our living room we could say "_I want a table here, a sofa there and a bookcase near the window_". We are basically deciding what objects to place in our room, while we can add more details about funcionalities and appearance through **attributes** and **style** (see below).
 </p>
 <br>
 <p align="left">
 
-<img align="left" width="140" height="64" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Attributes-Part.svg">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+<img align="left" width="140" height="64" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Attributes-Part.svg">Each type of element (elmType) has specific [attributes](https://docs.microsoft.com/en-us/sharepoint/dev/declarative-customization/formatting-syntax-reference#attributes) to setup its appearance or its behavior. For example, we can use [classes](https://zerg00s.github.io/sp-modern-classes/) to quickly apply a desired look or the <b> `href` </b> and <b> `target` </b> to make something clickable. 
 </p>
 <br>
 <p align="left">
-<img align="left" width="140" height="64" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Style-Part.svg">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+<img align="left" width="140" height="64" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Style-Part.svg">The style property is the kingdom of "make-up" and our tastes and fantasy can create something useful and beautiful too! Microsoft Lists allows a lot of [style instructions](https://docs.microsoft.com/en-us/sharepoint/dev/declarative-customization/formatting-syntax-reference#style) we can choose from. According to Microsoft Docs examples, you may have noticed that it's possible to setup the appearance both with classes and styles, so what's the difference? Well, classes are like "default styles" of a painting catalogue whereas you can apply a more specific color code in case you wanted a super custom painting for your living room.
 </p>
 <br>
 <p align="left">
