@@ -23,3 +23,17 @@ So if we can do all of those things in real life as mentioned in the examples ab
 </p>
 
 Therefore, when we use JSON formatting in Microsoft Lists, we are basically communicating a **set of properly organized instructions**, based on some [basic rules](https://techcommunity.microsoft.com/t5/microsoft-365-pnp-blog/introduction-to-json/ba-p/2049369) JSON is composed of. In return, what we get as a "reply" by Microsoft servers is a visual implementation of those instructions: our list formatted with a layout, appearance and funcionalities we consider meaningful and necessary for our needs. The more long and complex is our set of instructions, the more visually rich will be our final result.
+
+### JSON in Microsoft Lists formatting
+Ok, let's say we have learned the fundamentals (grammar) of JSON and now we want to ask Microsoft server to add this stuff, then add this other one and so on... well, as you may have noticed [in Microsoft Docs](https://docs.microsoft.com/en-us/sharepoint/dev/declarative-customization/column-formatting) you cannot write any instruction you want through JSON, but only those ones allowed by Microsoft. In other words, it's like choosing from a restaurant menù: yes, we can order as much as we want but only the dishes a restaurant is available to deliver to our table, according to its menù.
+
+<br>
+<p align="center">
+<i><b>Ok, but then what's the content we can add in JSON???</b></i>
+</p>
+<br>
+Well, as described in Microsoft Docs, there are a lot of **allowed things** we can write in Microsoft Lists JSON. For example, let's take the preview showed above:
+
+<p align="center">
+<img src="https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/List-Example.png" width="80%" height="80%">
+</p>
