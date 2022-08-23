@@ -1,4 +1,4 @@
-<h3></h3>
+<h3> </h3>
 
 ![](https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/Microsoft-Lists-Hub-Title.svg)
 
