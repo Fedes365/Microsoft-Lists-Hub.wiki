@@ -77,7 +77,7 @@ Taking the example image displayed above as a reference, here is a short descrip
 </p>
 <br>
 <p align="left">
-<img align="left" width="140" height="64" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/TxtContent-Part.svg">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+<img align="left" width="140" height="64" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/TxtContent-Part.svg">"<i>An optional property that specifies the text content of the element specified by elmType</i>" (def. <a href="https://docs.microsoft.com/en-us/sharepoint/dev/declarative-customization/formatting-syntax-reference#txtcontent">HERE</a>). In other words, you can tell Microsoft what text to display. It could correspond to the underlying data or not. But wait... text displayed through <b>txtContent</b> could be different from the underlying data! For example, if an email address is filled in a column's field, we could prefer <b>display</b> a custom text, such as <b><i>Contact this user</i></b>. This is just an example of a little more advanced use of Microsoft Lists JSON formatting and its amazing feature!
 </p>
 <br>
 
