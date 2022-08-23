@@ -82,7 +82,7 @@ Taking the example image displayed above as a reference, here is a short descrip
 <br>
 
 ### Try it yourself!
-Do you want to give a try to JSON custom formatting? Start with the example above. Create a single line of text column named <b> `MYCOLUMN` </b>, copy and paste this <a href="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Trial.json">JSON code sample</a> into the advanced formatting box of your column.
+Do you want to give a try to JSON custom formatting? You could start with a basic example like the one illustrated above. Create a single line of text column named <b> `MYCOLUMN` </b>, copy and paste this <a href="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Trial.json">JSON code sample</a> into the advanced formatting box of your column.
 <br>
 <br>
 
