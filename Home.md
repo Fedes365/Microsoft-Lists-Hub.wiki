@@ -56,7 +56,6 @@ The following resources are additional tools that could help you create custom J
 </p>
 <br>
 <p align="left">
-
 <a href="https://sharepoint-json-formatter.herokuapp.com"><img align="left" width="100" height="100" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/SharePoint-JSON-Formatter.svg"></a>**JSON Formatter**. Created by <a href="https://linkedin.com/in/alecmaly">Alec Maly</a>, this amazing online app is useful to assist in the creation of JSON for conditional formatting in Microsoft Lists. Basically, it's like a wizard where you can build your JSON step-by-step and easily get the code to be pasted in Microsoft Lists. You can also watch a <a href="https://www.youtube.com/watch?v=6vT4oGr2ZKU">video tutorial</a> to get started!
 </p>
 <br>
