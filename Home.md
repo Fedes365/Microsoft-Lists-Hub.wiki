@@ -39,7 +39,7 @@ The following resources are additional tools that could help you create custom J
 </p>
 <br>
 <p align="left">
-<a href="https://zerg00s.github.io/sp-modern-classes/"><img align="left" width="100" height="100" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Flicon.svg"></a><b>Fluent UI Icon Search</b>. A search engine where you can find all the "_out of the box_" icons to be used in Microsoft Lists, thanks to <a href="https://thechriskent.com">Chris Kent</a>.
+<a href="https://zerg00s.github.io/sp-modern-classes/"><img align="left" width="100" height="100" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Flicon.svg"></a><b>Fluent UI Icon Search</b>. A search engine where you can find all the <i>out of the box</i> icons to be used in Microsoft Lists, thanks to <a href="https://thechriskent.com">Chris Kent</a>.
 </p>
 <br>
 <br>
@@ -48,7 +48,7 @@ The following resources are additional tools that could help you create custom J
 </p>
 <br>
 <p align="left">
-<a href="https://www.w3schools.com/cssref/default.asp"><img align="left" width="100" height="100" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/W3S.svg"></a><b>W3Schools</b>. This site was created in 1998, and derives its name from the World Wide Web (WWW). Thanks to its simplified and interactive learning experiences, you'll be able to test all the allowed <a href="https://docs.microsoft.com/en-us/sharepoint/dev/declarative-customization/formatting-syntax-reference#style">style attributes</a> of you custom JSON code. Keep in mind that CSS3 standard has a lot of "_styling options_" and only a small part of them are allowed by Microsoft Lists formatting.
+<a href="https://www.w3schools.com/cssref/default.asp"><img align="left" width="100" height="100" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/W3S.svg"></a><b>W3Schools</b>. This site was created in 1998, and derives its name from the World Wide Web (WWW). Thanks to its simplified and interactive learning experiences, you'll be able to test all the allowed <a href="https://docs.microsoft.com/en-us/sharepoint/dev/declarative-customization/formatting-syntax-reference#style">style attributes</a> of you custom JSON code. Keep in mind that CSS3 standard has a lot of <i>styling options</i> and only a small part of them are allowed by Microsoft Lists formatting.
 </p>
 <br>
 <p align="left">
