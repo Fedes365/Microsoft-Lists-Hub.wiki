@@ -64,7 +64,7 @@ Taking the example image displayed above as a reference, here is a short descrip
 <br>
 <p align="left">
 
-<img align="left" width="140" height="64" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/ElmType-Part.svg"> With an [elmType](https://docs.microsoft.com/en-us/sharepoint/dev/declarative-customization/formatting-syntax-reference#elmtype) we are telling Microsoft what type of object we want to display. For example, when furnishing our living room we could say "_I want a table here, a sofa there and a bookcase near the window_". We are basically deciding what objects to place in our room, while we can add more details about funcionalities and appearance through **attributes** and **style** (see below).
+<img align="left" width="140" height="64" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/ElmType-Part.svg"> With an [elmType](https://docs.microsoft.com/en-us/sharepoint/dev/declarative-customization/formatting-syntax-reference#elmtype) we are telling Microsoft what type of object we want to display. For example, when furnishing our living room we could say "_I want a table here, a sofa there and a bookcase near the window_". We are basically deciding what objects to place in our room, while we can add more details about funcionalities and appearance through **attributes** and **style** (see below). As you can see in the illustration above, the JSON code makes use of one **div** elmType, which contains two other **span** elmTypes. Except for the _filepreview_ one, all the elmTypes allowed by Microsoft Lists corresponds to the **HTML tags**!
 </p>
 <br>
 <p align="left">
