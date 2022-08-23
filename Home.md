@@ -35,7 +35,7 @@ The following resources are additional tools that could help you create custom J
 <br>
 
 <p align="left">
-<a href="https://zerg00s.github.io/sp-modern-classes/"><img align="left" width="100" height="100" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/SharePoint-Classes.svg"></a><b>SharePoint Online Modern UI Classes</b>. [Denis Molodtsov](https://github.com/Zerg00s) built a complete list of SharePoint classes to be used in Microsoft Lists JSON formatting and SharePoint Framework solutions. This list is very useful if you want to apply a further customization to your solution, taking advance of a visual preview of each class.
+<a href="https://zerg00s.github.io/sp-modern-classes/"><img align="left" width="100" height="100" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/SharePoint-Classes.svg"></a><b>SharePoint Online Modern UI Classes</b>. <a href="https://github.com/Zerg00s">Denis Molodtsov</a> built a complete list of SharePoint classes to be used in Microsoft Lists JSON formatting and SharePoint Framework solutions. This list is very useful if you want to apply a further customization to your solution, taking advance of a visual preview of each class.
 </p>
 <br>
 <p align="left">
