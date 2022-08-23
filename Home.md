@@ -5,7 +5,7 @@
 </p>
 <br>
 <p align="center">
-<a href="https://github.com/Fedes365/Microsoft-Lists-Templates/wiki"><img src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Templates-Wiki-Card.svg" width="294px" height="154px"></a>&nbsp;<a href="https://github.com/Fedes365/Microsoft-Lists-Hub/wiki/Troubleshooting"><img src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Troubleshooting-Card.svg" width="294px" height="154px"></a>
+<a href="https://github.com/Fedes365/Microsoft-Lists-Templates/wiki"><img src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Templates-Wiki-Card.svg" width="294px" height="154px"></a>&nbsp;<a href="https://github.com/Fedes365/Microsoft-Lists-Hub/wiki/Troubleshooting"><img src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Troubleshooting-Card.svg" width="294px" height="154px"></a>&nbsp;<a href="https://techcommunity.microsoft.com/t5/sharepoint/bd-p/SharePoint_General"><img src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Community-Card.svg" width="294px" height="154px"></a>
 </p>
 <br>
 <p align="center">
