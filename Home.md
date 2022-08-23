@@ -60,5 +60,5 @@ The following resources are additional tools that could help you create custom J
 ***
 
 <p align="center">
-<a href="https://github.com/Fedes365/Microsoft-Lists-Templates/wiki#select-a-tutorial-from-the-cards-below-to-learn-more-about-microsoft-lists-json-formatting"><img src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Top-Button.svg" width="15%" height="15%"></a>
+<a href="https://github.com/Fedes365/Microsoft-Lists-Hub/wiki#-"><img src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Top-Button.svg" width="15%" height="15%"></a>
 </p>
