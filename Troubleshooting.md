@@ -14,7 +14,7 @@ Click or tap on the explanation title to expand.
 
 <br>
 
-| 🔴 **A class is not applied after adding it into a JSON code.**                               |
+| 🔴 **A class is not applied after adding it into a JSON code.**                            |
 |:-----------------|
 |<details><summary>**Explanation**</summary> There are <b>at least</b> 3 possible reasons about a class having no effect:<br>1. The class exists but isn't written correctly (check [HERE](https://zerg00s.github.io/sp-modern-classes/)) <br>2. The class simply doesn't exist (again, check [HERE](https://zerg00s.github.io/sp-modern-classes/))<br>3. A conflicting style has been already applied. In this case, it's important to remember that a style (for example <b> `"background-color": "green"` </b>) always <b>"win"</b> against a class (for example <b> `"class": "sp-css-backgroundColor-BgBlue"` </b>).
 ||</details>
