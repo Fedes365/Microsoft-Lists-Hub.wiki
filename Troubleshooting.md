@@ -9,14 +9,14 @@ Click or tap on the explanation title to expand.
 
 | 🔴 **After adding a JSON code into the advanced formatting box, the message <b>` Please enter valid formatting JSON` </b> appeared.**|
 |:-----------------|
-|<details><summary>**Explanation**</summary>This message appears frequently because there is some mistake related to JSON "**grammar**". One of the cool thing about JSON is the fact it relies on writing standards about brackets, commas, quote marks etc. On the other hand, it requires **precision** when it comes to write something. For example writing <b>` "elmType": div` </b> (wrong) is not the same of writing <b> `"elmType": "div"` </b> (correct). Check your code by using the right side code navigation bar, where some red dots appear when there are code mistakes. Alternatively, you could use a [JSON Formatter](https://jsonformatter.org/): paste your code into the left box and click on "Validate" button to check for possible mistakes shown in the right box.</details>|
+|<details><summary>**Explanation**</summary>This message appears frequently because there is some mistake related to JSON "**grammar**". One of the cool thing about JSON is the fact it relies on writing standards about brackets, commas, quote marks etc. On the other hand, it requires **precision** when it comes to write something. For example writing <b>` "elmType": div` </b> (wrong) is not the same of writing <b> `"elmType": "div"` </b> (correct). Check your code by using the right side code navigation bar, where some red dots will appear if there are code mistakes. Alternatively, you could use a [JSON Formatter](https://jsonformatter.org/): paste your code into the left box and click on "Validate" button to check for possible mistakes shown in the right box.</details>|
 ||
 
 <br>
 
 | 🔴 **A class is not applied after adding it into a JSON code.**                            |
 |:-----------------|
-|<details><summary>**Explanation**</summary> There are <b>at least</b> 3 possible reasons about a class having no effect:<br>1. The class exists but isn't written correctly (check [HERE](https://zerg00s.github.io/sp-modern-classes/)) <br>2. The class simply doesn't exist (again, check [HERE](https://zerg00s.github.io/sp-modern-classes/))<br>3. A conflicting style has been already applied. In this case, it's important to remember that a style (for example <b> `"background-color": "green"` </b>) always <b>"win"</b> against a class (for example <b> `"class": "sp-css-backgroundColor-BgBlue"` </b>).
+|<details><summary>**Explanation**</summary> There are <b>at least</b> 3 possible reasons about a class having no effect:<br>1. The class exists but isn't written correctly (check [HERE](https://zerg00s.github.io/sp-modern-classes/)) <br>2. The class simply doesn't exist (again, check [HERE](https://zerg00s.github.io/sp-modern-classes/))<br>3. A conflicting style has been already applied. In this case, it's important to remember that a style (for example <b> `"background-color": "green"` </b>) always <b>"wins"</b> against a class (for example <b> `"class": "sp-css-backgroundColor-BgBlue"` </b>).
 ||</details>
 
 <br>
