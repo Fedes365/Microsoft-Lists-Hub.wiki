@@ -21,7 +21,7 @@ Click or tap on the explanation title to expand.
 
 <br>
 
-| 🔴 **When <b> `"txtContent": "[$Your_Column_Name]"` </b> is applied, the content doesn't appear in a view.**           |
+| 🔴 **When <b> `"txtContent": "[$Your_Column_Name]"` </b> is applied, the content doesn't appear in a view.**          |
 |:-----------------|
 |<details><summary>**Explanation**</summary> This issue is pretty common when [custom views](https://docs.microsoft.com/en-us/sharepoint/dev/declarative-customization/view-formatting) are built through JSON and its occurrence is more frequent than you may think. As we know, a new list always comes with a default _out of the box_ view called <b> `"All items"` </b> (your native language UI has a corresponding translation). Since new columns can be added only through standard views like the default one, they could be missing in any new custom view. In this case, planning what fiels/columns will used in a Lists solution would be a good practice... <b>but</b> things don't always go according to plan! So, have a look at your list advanced settings (gear icon at the top righ corner) to check if one or more columns are missing in your new custom view.
 ||</details>
