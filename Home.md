@@ -54,6 +54,9 @@ The following resources are additional tools that could help you create custom J
 <a href="https://sharepoint-json-formatter.herokuapp.com"><img align="left" width="100" height="100" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/SharePoint-JSON-Formatter.svg"></a><b>JSON Formatter</b>. Created by <a href="https://linkedin.com/in/alecmaly">Alec Maly</a>, this amazing online app is useful to assist in the creation of JSON for conditional formatting in Microsoft Lists. Basically, it's like a wizard where you can build your JSON step-by-step and easily get the code to be pasted in Microsoft Lists. You can also watch a <a href="https://www.youtube.com/watch?v=6vT4oGr2ZKU">video tutorial</a> to get started!
 </p>
 <br>
+<p align="left">
+<a href="https://github.com/pnp/sp-formatter"><img align="left" width="100" height="100" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/SharePoint-Classes.svg"></a><b>SP Formatter</b>. Customize your SharePoint Column, View or Form Layout Formatting JSON using a full-featured editor instead of the default one. Supports <a href="https://chrome.google.com/webstore/detail/sp-formatter/fmeihfaddhdkoogipahfcjlicglflkhg?hl=en">Google Chrome</a> and <a href="https://microsoftedge.microsoft.com/addons/detail/sp-formatter/eenbldkdgbfcfachaccldfgiajgjmjhi?hl=en-US">Microsoft Edge (Chromium)</a>.
+</p>
 <br>
 
 ***
