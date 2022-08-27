@@ -62,7 +62,7 @@ The following resources are additional tools that could help you create custom J
 
 ***
 ### Credits:
-<img src="https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/Credits-Pics/Freepik.png" width="50" height="50"><a href="https://www.freepik.com/author/freepik">Freepik</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/Credits-Pics/Rawpixel.png" width="50" height="50"><a href="https://www.freepik.com/author/freepik">rawpixel.com</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/Credits-Pics/Storyset.png" width="50" height="50"><a href="https://www.freepik.com/author/freepik">storyset</a><br>
+<img src="https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/Credits-Pics/Freepik.png" width="40" height="40"><a href="https://www.freepik.com/author/freepik">Freepik</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/Credits-Pics/Rawpixel.png" width="40" height="40"><a href="https://www.freepik.com/author/freepik">rawpixel.com</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/Credits-Pics/Storyset.png" width="40" height="40"><a href="https://www.freepik.com/author/freepik">storyset</a><br>
 
 ***
 
