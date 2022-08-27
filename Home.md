@@ -58,6 +58,14 @@ The following resources are additional tools that could help you create custom J
 <a href="https://github.com/pnp/sp-formatter"><img align="left" width="100" height="100" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/SharePoint-Classes.svg"></a><b><a href="https://github.com/pnp/sp-formatter">SP Formatter</a></b>. Customize your SharePoint Column, View or Form Layout Formatting JSON using a full-featured editor instead of the default one. Supports <a href="https://chrome.google.com/webstore/detail/sp-formatter/fmeihfaddhdkoogipahfcjlicglflkhg?hl=en">Google Chrome</a> and <a href="https://microsoftedge.microsoft.com/addons/detail/sp-formatter/eenbldkdgbfcfachaccldfgiajgjmjhi?hl=en-US">Microsoft Edge (Chromium)</a>.
 </p>
 <br>
+<br>
+
+***
+### Credits:
+
+<img src="https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/Credits-Pics/Freepik.png" width="50%" height="50%"><a href="https://www.freepik.com/author/freepik">Freepik</a><br>
+[rawpixel.com](https://www.freepik.com/author/rawpixel-com) <br>
+[storyset](https://www.freepik.com/author/stories) <br>
 
 ***
 
