@@ -14,6 +14,10 @@
 <a href="https://github.com/Fedes365/Microsoft-Lists-Hub/wiki/Meet-the-Experts"><img src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Meet-Experts-Card.svg" width="294px" height="154px"></a>&nbsp;<a href="https://pnp.github.io/List-Formatting/"><img src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Microsoft-Samples-Card.svg" width="294px" height="154px"></a>&nbsp;<a href="https://www.youtube.com/playlist?list=PLR9nK3mnD-OXgMjDBdjWUTRia89oixBhx"><img src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Microsoft-Videos-Card.svg" width="294px" height="154px"></a>
 </p>
 <br>
+<p align="center">
+<a href="https://feedbackportal.microsoft.com/feedback/forum/ab3ad59e-6dd1-ec11-a7b5-0022481f35a4"><img src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Feedback-Card.svg" width="294px" height="154px"></a>
+</p>
+<br>
 
 ![](https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/Learning-Path-Bar.svg)
 
