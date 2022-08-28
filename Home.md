@@ -15,7 +15,7 @@
 </p>
 <br>
 <p align="center">
-<a href="https://feedbackportal.microsoft.com/feedback/forum/ab3ad59e-6dd1-ec11-a7b5-0022481f35a4"><img src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Feedback-Card.svg" width="294px" height="154px"></a>
+<a href="https://feedbackportal.microsoft.com/feedback/forum/ab3ad59e-6dd1-ec11-a7b5-0022481f35a4"><img src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Feedback-Card.svg" width="294px" height="64px"></a>
 </p>
 <br>
 
