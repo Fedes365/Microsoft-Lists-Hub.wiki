@@ -64,7 +64,7 @@ The following resources are additional tools that could help you create custom J
 <br>
 <br>
 <p align="left">
-<a href="https://4mata.com"><img align="left" width="80" height="80" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/4Mata.svg"></a><b><a href="https://4mata.com">4Mata</a></b>. With 4Mata is possible to format columns and views from scratch, thanks to a user interface integrated in SharePoint and always updated with new features. It comes with a free trial and a flexible subscription offering for one or more users.
+<a href="https://4mata.com"><img align="left" width="80" height="80" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/4Mata.svg"></a><b><a href="https://4mata.com">4Mata</a></b>. With 4Mata you can format columns and views from scratch as well as edit existing JSON code, thanks to a user interface integrated in SharePoint and always updated with new features. It comes with a free trial and a flexible subscription offering for one or more users.
 </p>
 <br>
 <br>
