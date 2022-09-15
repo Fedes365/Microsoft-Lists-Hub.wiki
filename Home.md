@@ -39,6 +39,10 @@ The following resources are additional tools that could help you create custom J
 <br>
 
 <p align="left">
+<a href="https://4mata.com"><img align="left" width="80" height="80" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/4Mata.svg"></a><b><a href="https://4mata.com">4Mata</a></b>. 4Mata is a drag and drop designer that empowers businesses to visualize data by designing and formatting SharePoint lists and forms. With this application, users can intuitively <a href="https://docs.4mata.com/">configure</a> highly customized SharePoint forms lists and libraries for reports, invoices, product details publishing, and contact information gathering to integrate business process requirements. 4Mata's drag-and-drop feature is most accessible for business users without coding skills. At the same time, the application is powerful enough for developers to perform <a href="https://deploy.4mata.com/">advanced operations</a>. 
+</p>
+<br>
+<p align="left">
 <a href="https://zerg00s.github.io/sp-modern-classes/"><img align="left" width="80" height="80" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/SharePoint-Classes.svg"></a><b><a href="https://zerg00s.github.io/sp-modern-classes/">SharePoint Online Modern UI Classes</a></b>. <a href="https://github.com/Zerg00s">Denis Molodtsov</a> built a complete list of SharePoint classes to be used in Microsoft Lists JSON formatting and SharePoint Framework solutions. This list is very useful if you want to apply a further customization to your solution, taking advance of a visual preview of each class.
 </p>
 <br>
@@ -60,11 +64,6 @@ The following resources are additional tools that could help you create custom J
 <br>
 <p align="left">
 <a href="https://github.com/pnp/sp-formatter"><img align="left" width="80" height="80" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/SharePoint-Classes.svg"></a><b><a href="https://github.com/pnp/sp-formatter">SP Formatter</a></b>. Customize your SharePoint Column, View or Form Layout Formatting JSON using a full-featured editor instead of the default one. Supports <a href="https://chrome.google.com/webstore/detail/sp-formatter/fmeihfaddhdkoogipahfcjlicglflkhg?hl=en">Google Chrome</a> and <a href="https://microsoftedge.microsoft.com/addons/detail/sp-formatter/eenbldkdgbfcfachaccldfgiajgjmjhi?hl=en-US">Microsoft Edge (Chromium)</a>.
-</p>
-<br>
-<br>
-<p align="left">
-<a href="https://4mata.com"><img align="left" width="80" height="80" src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/4Mata.svg"></a><b><a href="https://4mata.com">4Mata</a></b>. With 4Mata you can format columns and views from scratch as well as edit existing JSON code, thanks to a user interface integrated in SharePoint and always updated with new features. It comes with a free trial and a flexible subscription plan for one or more users.
 </p>
 <br>
 <br>
