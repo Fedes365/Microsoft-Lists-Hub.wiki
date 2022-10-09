@@ -6,13 +6,13 @@
 </p>
 
 ### Introduction
-The goal of this recap is to help users move from the Level 1 of the Learning Path towards the next step, thanks to a visual overview of JSON formatting basic structure in Microsoft Lists. Therefore, it would come ideally **after** reading the [Introduction to JSON](https://techcommunity.microsoft.com/t5/microsoft-365-pnp-blog/introduction-to-json/ba-p/2049369) article (see homepage tile) and along with [Getting started on creating SharePoint list formatting definitions with JSON](https://www.youtube.com/watch?v=QSVT4vPKLqY&list=PLR9nK3mnD-OXgMjDBdjWUTRia89oixBhx&index=54) video tutorial produced by [Chris Kent](https://thechriskent.com/About/).
+The goal of this recap is to help users move from the Level 1 of the Learning Path towards the next step, thanks to a visual overview of JSON formatting basic structure in Microsoft Lists. Therefore, it would come ideally **along with** the [Introduction to JSON](https://techcommunity.microsoft.com/t5/microsoft-365-pnp-blog/introduction-to-json/ba-p/2049369) article (see homepage tile) and [Getting started on creating SharePoint list formatting definitions with JSON](https://www.youtube.com/watch?v=QSVT4vPKLqY&list=PLR9nK3mnD-OXgMjDBdjWUTRia89oixBhx&index=54) video tutorial produced by [Chris Kent](https://thechriskent.com/About/).
 
 ***
 
 
 ### What is formatting?
-**Everyday we apply "formatting" to a lot of things**. Whether we are setting up the dinner table for our guests or furnishing and decorate our house, we are basically making and implementing decisions regarding apppearance, layout and functionalities of something to be used. And every time we do this, we are building something that is meaningful for us or for other people involved (eg. the guests of our dinner).
+**Everyday we apply "formatting" to a lot of things**. Whether we are setting up the dinner table for our guests or furnishing and decorate our house, we are basically making and implementing decisions regarding appearance, layout and functionalities of something to be used. And every time we do this, we are building something that is meaningful for us or for other people involved (eg. the guests of our dinner).
 
 <p align=center>
 <img src="https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/Man-Thinking.svg">
