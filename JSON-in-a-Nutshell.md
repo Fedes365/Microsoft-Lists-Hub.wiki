@@ -12,7 +12,7 @@ The goal of this recap is to help users move from the Level 1 of the Learning Pa
 
 
 ### What is formatting?
-**Everyday we apply "formatting" to a lot of things**. Whether we are setting up the dinner table for our guests or furnishing and decorate our house, we are basically making and implementing decisions regarding appearance, layout and functionalities of something to be used. And every time we do this, we are building something that is meaningful for us or for other people involved (eg. the guests of our dinner).
+**Everyday we apply "formatting" to a lot of things**. Whether we are setting up a dinner table for our guests or furnishing and decorate our house, we are basically making and implementing decisions regarding appearance, layout and functionalities of something to be used. And every time we do this, we are building something that is meaningful for us or for other people involved (eg. the guests of our dinner).
 
 <p align=center>
 <img src="https://github.com/Fedes365/Microsoft-Lists-Hub/blob/main/Man-Thinking.svg">
